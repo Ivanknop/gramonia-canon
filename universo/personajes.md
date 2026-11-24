@@ -22,6 +22,7 @@ Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de arch
 - **Venado**: policía del Reino Animal. **Vaca**: vende queso. **Oso, Alce, Jirafa**: vecinos del Reino Animal. *(León y el queso)*
 - **Cleo**: oveja, "la mejor ayudante de sueños del mundo gramonil": cuenta ovejas para que otros duerman. *(Cleo quiere dormir)*
 - **Mortinia** (gata), **Don Rulio** (toro), **Naldo** (perro), **Julia** (niña que contrata a Cleo). *(Cleo quiere dormir)*
+- **La Caperucita pirata**: Caperucita de caperuza lila vestida de pirata (parche, garfio y loro), navega rumbo a las Islas Arcoíris. ¿Es Sofía? **(a confirmar)** *(Colores de Gramonia, dibujo `caperucita_pirata`)*
 - **Timoteo**: lobito feroz que quiere ser Caperucita por un día. Su Caperucita es la Caperucita Verde Oliva. *(Timoteo quiere una caperuza)*
 - **Aurora**: joven humana. Una vez el Árbol fue dañado por algo que tiene que ver con ella; es una historia todavía no contada. *(El Árbol que sostiene Gramonia)*
 - **Alma** (cuento escrito por Regi), **Anastasia**, **Tomás**: protagonistas de cuentos todavía no pasados al canon. **(a completar leyendo los cuentos)**
