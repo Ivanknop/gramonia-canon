@@ -14,7 +14,7 @@ Se avanza caminando en la vida real. Aportó: Sofía como protagonista y su cape
 ### Colores de Gramonia
 Pintar por números. Mututu robó los colores a cuadros de toda índole; cada cuadro completado revela una pieza de un bioma de Gramonia (ver `universo/lugares.md`).
 
-Aportó (todo **(a confirmar)**): cuadros de los cuentos (el Árbol Mágico de noche, el cumpleaños del Rocanón en el Árbol, el Pozo Sanador, Todos los caminos, Cleo quiere dormir, Timoteo y su caperuza, la Caperucita pirata, el Rocanón en la copa, León y Kiribiki, Alma y sus alas); Alma en la Montaña Dragón; el Pozo Sanador ubicado en el Bosque Mágico; la Caperucita pirata.
+Aportó (todo **(a confirmar)**): cuadros de los cuentos (el Árbol Mágico de noche, el cumpleaños del Rocanón en el Árbol, el Pozo Sanador, Todos los caminos, Cleo quiere dormir, Timoteo y su caperuza, la Caperucita pirata, el Rocanón en la copa, León y Kiribiki, Alma y sus alas); Alma en la Montaña Dragón (confirmado por Iván); el Pozo Sanador ubicado en el Bosque Mágico; la Caperucita pirata.
 
 ### Gramonia Focus
 App de concentración. Elegís cuántos minutos te concentrás, las apps que elijas descansan, y cada sesión le da a Magalí cosas para las aventuras de Gramonia. La primera aventura es la torta de cumpleaños del Rocanón, del cuento "El cumpleaños más esperado".
