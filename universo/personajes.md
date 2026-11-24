@@ -26,4 +26,4 @@ Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de arch
 - **Timoteo**: lobito feroz que quiere ser Caperucita por un día. Su Caperucita es la Caperucita Verde Oliva. *(Timoteo quiere una caperuza)*
 - **Aurora**: joven humana. Una vez el Árbol fue dañado por algo que tiene que ver con ella; es una historia todavía no contada. *(El Árbol que sostiene Gramonia)*
 - **Alma** (cuento escrito por Regi), **Anastasia**, **Tomás**: protagonistas de cuentos todavía no pasados al canon. **(a completar leyendo los cuentos)**
-- **Alma**: chica de pelo lila con alas de dragón violetas. Vive en la Montaña Dragón (Iván le dice también "Reino Dragón", 2026-11-24). *(Colores de Gramonia, dibujo `alma`)*
+- **Alma**: dragona de escamas violetas que también tiene una versión humana: chica de pelo lila con alas de dragón violetas (así aparece en el dibujo `alma`). Vive en la Montaña Dragón (Iván le dice también "Reino Dragón"). Confirmado por Iván, 2026-11-24. *(Colores de Gramonia, dibujo `alma`)*
