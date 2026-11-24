@@ -1,0 +1,27 @@
+# Personajes
+
+Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de archivo en `assets/personajes/`.
+
+## Del primer juego (Caminando por Gramonia)
+
+- **Sofía** (`caperucita`, `caperucita_sin_caperuza`, `caperucita_espalda`, `caperucita_animada`, `sofia_caminando`): niña, Caperucita aprendiz. Al principio no tiene caperuza; la abuelita le hace una lila. Quiere ser la heroína que salve Gramonia. Sueña con llegar a la cima del Árbol Mágico. Una vez se quedó dormida junto al Árbol, en el CATAM. *(cuento: El sueño de Sofía; Caminando por Gramonia)*
+- **La abuelita** de Sofía: vive junto a un jardín en el Campo de Caperucitas. Tiñe y teje caperuzas. *(Caminando por Gramonia)*
+- **Papá** de Sofía (`papa`): vive en la Ciudad. Cariñoso, ofrece chocolatada. Su favorita es la mermelada de frutillas. *(Caminando por Gramonia)*
+- **Hada Madrina** (`hada_madrina`, `hada_madrina_animada`): sabe que Mututu despertó y guía a Sofía. *(Caminando por Gramonia)*
+- **Rocanón** (`rocanon`, `rocanon_animado`): ave rojiza y enorme que anida en la copa del Árbol Mágico hace miles de años. Sus plumas caídas son las estrellas. Su comida favorita son las semillas de fuego. Conoce a Mututu de hace mucho. *(cuento; Caminando por Gramonia)*
+- **Hormigas guardianas** (`hormigas`): viven en el Bosque y conocen todos los caminos. Hablan en "hormigués" (bailan, dan tres vueltas y un saltito para decir "por acá"). Dejan pasar a quien arma su acertijo. *(cuento; Caminando por Gramonia)*
+- **Dragones** (`dragones`): viven en la Montaña Dragón. Les encantan las gemas. Con sus alas pueden calmar tormentas. Echan un poco de humo cuando se sorprenden. *(Caminando por Gramonia)*
+- **El Lobo de la tienda** (`lobo`, `lobo_animado`): como todos los Lobos, guardián y de pocas palabras. Junta cosas en su mochila y las cambia por monedas. Usa anteojos "para leer mapas. Y precios". *(Caminando por Gramonia)*
+- **Viejo marinero** del Muelle: sabe que solo los dragones calman la tormenta. *(Caminando por Gramonia)*
+- **Mututu**: ver `mututu.md`.
+
+## De los cuentos
+
+- **León**: trabaja en la oficina de correos del Reino Animal. *(León y el queso, "el cuento que inicia todo Gramonia")*
+- **Kiribiki**: ratón que robaba quesos porque tenía hambre. No es malo. Termina cocinando ensaladas para León a cambio de queso. *(León y el queso)*
+- **Venado**: policía del Reino Animal. **Vaca**: vende queso. **Oso, Alce, Jirafa**: vecinos del Reino Animal. *(León y el queso)*
+- **Cleo**: oveja, "la mejor ayudante de sueños del mundo gramonil": cuenta ovejas para que otros duerman. *(Cleo quiere dormir)*
+- **Mortinia** (gata), **Don Rulio** (toro), **Naldo** (perro), **Julia** (niña que contrata a Cleo). *(Cleo quiere dormir)*
+- **Timoteo**: lobito feroz que quiere ser Caperucita por un día. Su Caperucita es la Caperucita Verde Oliva. *(Timoteo quiere una caperuza)*
+- **Aurora**: joven humana. Una vez el Árbol fue dañado por algo que tiene que ver con ella; es una historia todavía no contada. *(El Árbol que sostiene Gramonia)*
+- **Alma** (cuento escrito por Regi), **Anastasia**, **Tomás**: protagonistas de cuentos todavía no pasados al canon. **(a completar leyendo los cuentos)**
