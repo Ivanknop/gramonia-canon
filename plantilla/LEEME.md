@@ -10,6 +10,6 @@ bash canon/tool/enlazar-skills.sh
 Completá el `CLAUDE.md` con lo propio del juego y borrá este `LEEME.md`.
 
 - `.devcontainer/`: el mismo entorno que gramonia-steps (Flutter, Android SDK, JDK 17, Claude Code). Al crear el contenedor trae el canon y enlaza sus skills.
-- `.gitignore`: el de gramonia-steps (no sube keystores, `arte/` ni `docs/`).
+- `.gitignore`: el de gramonia-steps (no sube keystores, `docs/keys` ni `arte/`; `docs/` sí va a git).
 - `CLAUDE.md`: arranca importando el canon con `@canon/CLAUDE.md`.
 - Si el `Dockerfile` cambia en un juego (por ejemplo, otra versión de Android), conviene actualizarlo también acá.
