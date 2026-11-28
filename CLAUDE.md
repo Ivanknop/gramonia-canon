@@ -35,8 +35,9 @@ El canon trae skills, enlazadas en `.claude/skills/`: `gramonia-textos` (escribi
 
 1. Sumalo al archivo del canon que corresponda, marcado con el juego de donde sale, por ejemplo `(Colores de Gramonia)`.
 2. Anotalo en `canon/juegos.md`.
-3. Hacé el commit dentro de `canon/` y abrí un PR en `gramonia-canon`. Después actualizá el submódulo en el juego.
-4. Lo que no esté decidido por Iván va marcado **(a confirmar)**.
+3. Los cambios del canon van en commits del repo del canon (dentro de `canon/`), nunca mezclados con los commits del juego. Commit, push o PR, solo cuando Iván lo pida. Después de publicar el canon, se actualiza el submódulo en el juego, con su propio commit.
+4. Varios juegos usan el canon: no borres ni renombres archivos sin revisar que ningún juego los use.
+5. Lo que no esté decidido por Iván va marcado **(a confirmar)**.
 
 ## Stack común
 

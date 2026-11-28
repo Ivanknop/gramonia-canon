@@ -16,5 +16,5 @@ Usala cuando el juego agrega algo que pasa a ser verdad del universo: un persona
    - palabra propia → `glosario.md`
 3. Anotá en `canon/juegos.md`, en la sección del juego, qué aportó.
 4. Si contradice algo del canon, no lo pises: preguntale a Iván. Los cuentos mandan.
-5. Dentro de `canon/`: creá una rama, hacé el commit y abrí un PR en `Ivanknop/gramonia-canon`. Explicale a Iván en español simple qué cambió.
-6. Cuando el PR esté aceptado, en el juego: `git submodule update --remote canon` y commit del submódulo actualizado.
+5. Explicale a Iván en español simple qué cambió. Los cambios quedan dentro de `canon/`, en el repo del canon: nunca en un commit del juego. Commit, push o PR en `Ivanknop/gramonia-canon`, solo cuando Iván lo pida.
+6. Cuando el canon esté publicado, en el juego: `git submodule update --remote canon` y un commit aparte con el submódulo actualizado.
