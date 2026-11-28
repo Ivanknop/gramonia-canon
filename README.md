@@ -23,6 +23,7 @@ Acá vive lo que es verdad en Gramonia: el mundo, los personajes, los lugares, M
 | `skills/` | Skills de Claude Code para todos los juegos: textos, sumar al canon, arte. |
 | `plantilla/` | Lo que se copia a un juego nuevo: devcontainer, `.gitignore` y `CLAUDE.md`. |
 | `tool/enlazar-skills.sh` | Enlaza las skills en `.claude/skills/` del juego. |
+| `tool/clean_checker.py` | Saca el fondo de cuadritos pintado (falsa transparencia) de los dibujos de Gemini. |
 
 ## Cómo lo usa un juego
 
