@@ -2,7 +2,7 @@
 
 | Juego | Repo | Línea temporal | Estado |
 | --- | --- | --- | --- |
-| **Caminando por Gramonia** (gramonia-steps) | https://github.com/Ivanknop/gramonia-steps | Línea de la tormenta | Capítulo 1 publicado (1.2.0) |
+| **Caminando por Gramonia** (gramonia-steps) | https://github.com/Ivanknop/gramonia-steps | Línea de la tormenta | Capítulo 1 publicado (1.2.1) |
 | **Colores de Gramonia** (pintar por números) | (por crear) | Línea de los colores | En diseño |
 
 ## Qué aportó cada uno

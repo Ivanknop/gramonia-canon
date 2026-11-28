@@ -4,7 +4,7 @@ Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de arch
 
 ## Del primer juego (Caminando por Gramonia)
 
-- **Sofía** (`caperucita`, `caperucita_sin_caperuza`, `caperucita_espalda`, `caperucita_animada`, `sofia_caminando`): niña, Caperucita aprendiz. Al principio no tiene caperuza; la abuelita le hace una lila. Quiere ser la heroína que salve Gramonia. Sueña con llegar a la cima del Árbol Mágico. Una vez se quedó dormida junto al Árbol, en el CATAM. *(cuento: El sueño de Sofía; Caminando por Gramonia)*
+- **Sofía** (`caperucita`, `caperucita_sin_caperuza`, `caperucita_espalda`, `caperucita_animada`, `sofia_caminando`, `sofia_preocupada`): niña, Caperucita aprendiz. Al principio no tiene caperuza; la abuelita le hace una lila. Quiere ser la heroína que salve Gramonia. Sueña con llegar a la cima del Árbol Mágico. Una vez se quedó dormida junto al Árbol, en el CATAM. *(cuento: El sueño de Sofía; Caminando por Gramonia)*
 - **La abuelita** de Sofía: vive junto a un jardín en el Campo de Caperucitas. Tiñe y teje caperuzas. *(Caminando por Gramonia)*
 - **Papá** de Sofía (`papa`): vive en la Ciudad. Cariñoso, ofrece chocolatada. Su favorita es la mermelada de frutillas. *(Caminando por Gramonia)*
 - **Hada Madrina** (`hada_madrina`, `hada_madrina_animada`): sabe que Mututu despertó y guía a Sofía. *(Caminando por Gramonia)*
@@ -12,7 +12,7 @@ Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de arch
 - **Hormigas guardianas** (`hormigas`): viven en el Bosque y conocen todos los caminos. Hablan en "hormigués" (bailan, dan tres vueltas y un saltito para decir "por acá"). Dejan pasar a quien arma su acertijo. *(cuento; Caminando por Gramonia)*
 - **Dragones** (`dragones`): viven en la Montaña Dragón. Les encantan las gemas. Con sus alas pueden calmar tormentas. Echan un poco de humo cuando se sorprenden. *(Caminando por Gramonia)*
 - **El Lobo de la tienda** (`lobo`, `lobo_animado`): como todos los Lobos, guardián y de pocas palabras. Junta cosas en su mochila y las cambia por monedas. Usa anteojos "para leer mapas. Y precios". *(Caminando por Gramonia)*
-- **Viejo marinero** del Muelle: sabe que solo los dragones calman la tormenta. *(Caminando por Gramonia)*
+- **Viejo marinero** del Muelle: conoce el mar desde hace muchos años ("olor a sal y botas mojadas"). Sabe que solo los dragones calman la tormenta y lo cuenta como adivinanza: "unos que tienen alas enormes y aman las cosas que brillan". Todavía no tiene dibujo. *(Caminando por Gramonia)*
 - **Mututu**: ver `mututu.md`.
 
 ## De los cuentos
