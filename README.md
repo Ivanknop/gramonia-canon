@@ -24,10 +24,29 @@ Acá vive lo que es verdad en Gramonia: el mundo, los personajes, los lugares, M
 | `plantilla/` | Lo que se copia a un juego nuevo: devcontainer, `.gitignore` y `CLAUDE.md`. |
 | `tool/enlazar-skills.sh` | Enlaza las skills en `.claude/skills/` del juego. |
 | `tool/clean_checker.py` | Saca el fondo de cuadritos pintado (falsa transparencia) de los dibujos de Gemini. |
+| `nuevo-proyecto.sh` / `nuevo-proyecto.ps1` | Crean un juego nuevo a partir de `plantilla/`. |
 
 ## Cómo lo usa un juego
 
-**Juego nuevo:** copiá el contenido de `plantilla/` a la raíz del juego y seguí `plantilla/LEEME.md`. Ya trae el devcontainer, el `.gitignore` y un `CLAUDE.md` que importa el canon.
+**Juego nuevo:** un solo comando, desde la raíz del canon (o con su ruta completa).
+
+En Linux (o Git Bash en Windows):
+
+```
+bash nuevo-proyecto.sh colores-de-gramonia ~/Informatica/apps linux ar.knopoff
+```
+
+En Windows (PowerShell 5.1 o 7):
+
+```
+.\nuevo-proyecto.ps1 -Nombre colores-de-gramonia -Ruta C:\Informatica\apps -Os windows -Org ar.knopoff
+```
+
+El `org` es opcional: si no lo pasás, se pregunta en la terminal. Cuidado: el `applicationId` de Android que se arma con `org` + nombre no se puede cambiar después de publicar la app.
+
+El script crea `<ruta>/<nombre>`, copia `plantilla/`, agrega este repo como submódulo en `canon/`, inicializa git y arma un commit inicial (si tu git tiene `user.name`/`user.email` configurados). El parámetro `os` es la compu donde vas a programar, no el contenedor (que siempre es Linux): en Windows evita symlinks en el host, normaliza finales de línea a LF y agrega `.vscode/settings.json`; en Linux enlaza las skills de una vez y marca `post-create.sh` como ejecutable. El devcontainer, al crearse, corre `flutter create` para armar el proyecto Flutter.
+
+Al terminar, el script imprime los próximos pasos según tu sistema (Docker, VS Code con Dev Containers, etc.).
 
 **Juego que ya existe** (como gramonia-steps):
 
