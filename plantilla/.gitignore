@@ -16,3 +16,6 @@ android/key.properties
 # salida de keytool, que puede tener contraseñas.
 docs/keys
 arte/
+# Enlaces a las skills del canon (los crea canon/tool/enlazar-skills.sh).
+# En Windows, los symlinks commiteados se rompen al clonar.
+.claude/skills/

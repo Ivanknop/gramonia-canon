@@ -1,6 +1,10 @@
 # Plantilla para un juego nuevo de Gramonia
 
-Copiá todo lo que hay en esta carpeta (incluidas `.devcontainer/` y `.gitignore`, que están ocultas) a la raíz del juego nuevo. Después, desde la raíz del juego:
+Lo normal es crear el juego con `nuevo-proyecto.sh` o `nuevo-proyecto.ps1`, en la raíz del canon (ver el README del canon, sección "Juego nuevo"). Esta carpeta es lo que esos scripts copian.
+
+## A mano (alternativa)
+
+Copiá todo lo que hay en esta carpeta (incluidos `.devcontainer/`, `.gitignore` y `.gitattributes`, que están ocultos) a la raíz del juego nuevo. Después, desde la raíz del juego:
 
 ```
 git submodule add https://github.com/Ivanknop/gramonia-canon canon
