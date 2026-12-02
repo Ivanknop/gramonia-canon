@@ -28,5 +28,5 @@ Es una app hecha por Iván: explicá los pasos en español simple.
 
 - Conectar el celular por WiFi: `adb pair IP:PUERTO` y `adb connect IP:PUERTO`; verificar con `adb devices`.
 - Correr en el celular: `flutter run`
-- Traer lo nuevo del canon: `git submodule update --remote canon`
+- Traer lo nuevo del canon: `git submodule update --remote canon` y `bash canon/tool/enlazar-skills.sh`
 - APK de release: `flutter build apk --release --split-per-abi` (al release se sube `app-arm64-v8a-release.apk`). **Siempre con `--split-per-abi`, desde la primera versión:** le suma 2000 al código de versión del APK de arm64. Si una versión sale con la opción y la siguiente sin ella, el código baja y Android no deja actualizar ("paquete no válido"). Pasó en gramonia-steps 1.2.1.

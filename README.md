@@ -20,11 +20,12 @@ Acá vive lo que es verdad en Gramonia: el mundo, los personajes, los lugares, M
 | `estilo/visual.md` | Tipografías, colores e ilustraciones. |
 | `juegos.md` | Los juegos y qué aportó cada uno. |
 | `assets/` | Personajes y tipografías para usar en los juegos. |
-| `skills/` | Skills de Claude Code para todos los juegos: textos, sumar al canon, arte. |
+| `skills/` | Skills de Claude Code para todos los juegos: textos, sumar al canon, arte, créditos, limpiar código, auditar qué va al canon y actualizar. |
 | `plantilla/` | Lo que se copia a un juego nuevo: devcontainer, `.gitignore` y `CLAUDE.md`. |
 | `tool/enlazar-skills.sh` | Enlaza las skills en `.claude/skills/` del juego. |
 | `tool/clean_checker.py` | Saca el fondo de cuadritos pintado (falsa transparencia) de los dibujos de Gemini. |
 | `nuevo-proyecto.sh` / `nuevo-proyecto.ps1` | Crean un juego nuevo a partir de `plantilla/`. |
+| `LICENSE` | Derechos de autor del canon. Las tipografías tienen su propia licencia. |
 
 ## Cómo lo usa un juego
 
@@ -64,7 +65,7 @@ Al terminar, el script imprime los próximos pasos según tu sistema (Docker, VS
 
 3. Enlazar las skills: `bash canon/tool/enlazar-skills.sh`. Sumá esa línea al `post-create.sh` del devcontainer, después de `git submodule update --init`.
 
-4. Para traer cambios nuevos del canon: `git submodule update --remote canon`.
+4. Para traer cambios nuevos del canon: `git submodule update --remote canon` y después `bash canon/tool/enlazar-skills.sh` (suma las skills nuevas y borra las que ya no están). Los pasos completos están en la skill `gramonia-actualizar`.
 
 Quien clona un juego por primera vez usa `git clone --recursive`, o después corre `git submodule update --init`.
 
