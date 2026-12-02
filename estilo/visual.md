@@ -20,6 +20,10 @@
 - Nombre de archivo = `id` del personaje o lugar, en minúscula y con guion bajo.
 - **(a completar)**: el prompt base que se usa en Gemini para que todos los dibujos tengan el mismo estilo.
 
+## Créditos
+
+- Igual en todos los juegos: una sola pantalla sobre el mapa oscurecido, con los autores en grande y el link a los cuentos. El detalle está en la skill `gramonia-creditos`.
+
 ## Música
 
 - Loops en OGG, generados con Gemini. En gramonia-steps: intro, aventura, tensión y final.

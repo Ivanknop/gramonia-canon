@@ -22,7 +22,17 @@ Este archivo viene del repo `gramonia-canon`, incluido en el juego como submódu
 
 ## Skills
 
-El canon trae skills, enlazadas en `.claude/skills/`: `gramonia-textos` (escribir textos), `gramonia-sumar-al-canon` (agregar algo al universo) y `gramonia-arte` (dibujos). Usalas.
+El canon trae skills, enlazadas en `.claude/skills/`. Usalas:
+
+- `gramonia-textos`: escribir o revisar textos que ve quien juega.
+- `gramonia-sumar-al-canon`: agregar al universo un personaje, lugar o hecho.
+- `gramonia-arte`: pedir y preparar dibujos.
+- `gramonia-creditos`: armar o revisar la pantalla de créditos.
+- `gramonia-limpiar-codigo`: limpiar comentarios, archivos de testeo que sobran y tests repetidos.
+- `gramonia-auditar-canon`: ver qué tiene un juego que serviría a todos.
+- `gramonia-actualizar`: actualizar el canon, traerlo a un juego y sacar versiones.
+
+Después de actualizar el canon en un juego, corré `bash canon/tool/enlazar-skills.sh` (ver la skill `gramonia-actualizar`).
 
 ## Reglas fijas de texto
 
