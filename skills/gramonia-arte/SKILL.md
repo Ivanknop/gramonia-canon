@@ -9,7 +9,7 @@ Usala cuando haga falta un dibujo nuevo (personaje, lugar, objeto, fondo) o al s
 
 1. Leé `canon/estilo/visual.md`. Si el dibujo es de un personaje o lugar del canon, leé cómo es en `canon/universo/`.
 2. Si el personaje ya tiene dibujo en `canon/assets/personajes/`, usá ese. No generes otra versión distinta.
-3. Para un dibujo nuevo, escribile a Iván el prompt para Gemini: describí al personaje o lugar como dice el canon y pedí el mismo estilo que los dibujos que ya hay. Personajes con fondo transparente; fondos verticales para celular.
+3. Para un dibujo nuevo, escribile a Iván el prompt para Gemini: describí al personaje o lugar como dice el canon y usá el prompt base de `canon/estilo/visual.md`, con un dibujo de referencia adjunto. Personajes y objetos con fondo blanco liso (después se saca); fondos verticales para celular.
 4. Si Gemini devuelve el dibujo con el fondo de cuadritos grises y blancos pintado (falsa transparencia), limpialo con `python3 -I canon/tool/clean_checker.py entrada.jpeg salida.png` (necesita python3-pil, numpy y scipy) y revisalo a ojo antes de convertirlo.
 5. Antes de convertir, revisá los archivos que bajaste de Gemini: a veces llegan con la extensión repetida (`barco.jpeg.jpeg`) o fuera de su carpeta, y así `convert_art.py` no los encuentra.
 6. Convertí los dibujos a WebP con `python3 -I canon/tool/convert_art.py [id ...]`, desde la raíz del juego. Carpetas: `arte/objetos/` → `assets/items/`, `arte/personajes/` → `assets/characters/`, `arte/lugares/*.gif` → `assets/places/`.
