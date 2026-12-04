@@ -37,4 +37,4 @@ Así todos los dibujos tienen el mismo estilo (de gramonia-steps):
 
 - Loops en OGG, generados con Gemini. En gramonia-steps: intro, aventura, tensión y final.
 - Para loops, pedirle a Gemini temas de 2 o 3 minutos, parejos: mismo tempo e instrumentos todo el tema, sin intro ni final. Así `canon/tool/make_loops.py` encuentra un buen corte.
-- **(a completar)**: el prompt base que se usa en Gemini para la música.
+- **(a confirmar: Iván lo agrega)**: el prompt base que se usa en Gemini para la música.
