@@ -10,6 +10,13 @@
     "source=gramonia-gradle,target=/home/vscode/.gradle,type=volume",
     "source=gramonia-pub-cache,target=/home/vscode/.pub-cache,type=volume",
     "source=gramonia-claude,target=/home/vscode/.claude,type=volume",
+    // El volumen de .android guarda la clave de debug con la que está firmada
+    // la app instalada en el celular. En un juego que ya existe, no le cambies
+    // el nombre (ni pases al devcontainer nuevo de la plantilla sin pensarlo):
+    // con un volumen nuevo se pierde la clave y el celular no acepta la
+    // actualización. gramonia-steps sigue con su devcontainer viejo (volumen
+    // gramonia-android) por eso. Si el volumen está vacío, post-create.sh
+    // restaura la clave desde .devcontainer/android-keys/, si existe la copia.
     "source=${localWorkspaceFolderBasename}-android,target=/home/vscode/.android,type=volume"
   ],
   "containerEnv": {
