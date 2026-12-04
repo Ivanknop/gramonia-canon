@@ -21,6 +21,7 @@ Acá vive lo que es verdad en Gramonia: el mundo, los personajes, los lugares, M
 | `juegos.md` | Los juegos y qué aportó cada uno. |
 | `assets/` | Personajes y tipografías para usar en los juegos. |
 | `skills/` | Skills de Claude Code para todos los juegos: textos, sumar al canon, arte, créditos, limpiar código, auditar qué va al canon y actualizar. |
+| `packages/gramonia_core/` | Paquete Dart con lo que comparten los juegos: reloj, género y nombre, tema, créditos y la ayuda para los tests de partidas. Ver su README. |
 | `plantilla/` | Lo que se copia a un juego nuevo: devcontainer, `.gitignore` y `CLAUDE.md`. |
 | `tool/enlazar-skills.sh` | Enlaza las skills en `.claude/skills/` del juego. |
 | `tool/clean_checker.py` | Saca el fondo de cuadritos pintado (falsa transparencia) de los dibujos de Gemini. |

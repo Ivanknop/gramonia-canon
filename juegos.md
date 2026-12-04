@@ -31,7 +31,9 @@ Lo que comparten los juegos, para que se parezcan por dentro:
 - APK de release: `flutter build apk --release --split-per-abi` (al release se sube `app-arm64-v8a-release.apk`). **Siempre con `--split-per-abi`, desde la primera versión:** le suma 2000 al código de versión del APK de 64 bits. Si una versión sale con la opción y la siguiente sin ella, el código baja y Android no deja actualizar ("paquete no válido"). Pasó en gramonia-steps 1.2.1.
 - Reloj inyectable: la hora sale de un `Clock` (`SystemClock` en la app, uno fijo en los tests), nunca de `DateTime.now()` suelto en la lógica. Los días se guardan como texto `aaaa-mm-dd` (`dateKey`), en hora local. Así se pueden probar el cambio de día, las rachas y los bonos.
 - Nunca subir la keystore ni `key.properties`.
-- **Próximo paso:** un paquete Dart `gramonia_core` con lo que hoy está en gramonia-steps y sirve a todos (tema, `OutlinedText`, diálogos, variantes de género, música).
+- Paquete Dart `gramonia_core`, en `packages/gramonia_core/` del canon. Cada juego lo suma con `gramonia_core: path: canon/packages/gramonia_core` (ver su README).
+  - Ya tiene: `Clock` y `dateKey`; género y nombre (`Genero`, `conGenero`, `paraQuienJuega`…); el tema y `OutlinedText`; la pantalla de créditos; y, para los tests, `testPartidasGuardadas` (`package:gramonia_core/testing.dart`).
+  - Falta (sigue en gramonia-steps; llega cuando el segundo juego lo pida): diálogos y `Linea`, `Panel`, `GameImage` y demás widgets, música.
 
 ### Trampas conocidas
 
