@@ -28,5 +28,6 @@ Lo que comparten los juegos, para que se parezcan por dentro:
 - Las partidas nunca se pierden en una actualización: `GameSave.version` y migración con test.
   - En `GameSave.decode`, lo que existe desde una versión se lee con `>=` (por ejemplo `if (version >= 9)`), nunca con `==`. Con `==`, la 1.3.1 de gramonia-steps habría borrado el capítulo 2 de las partidas de la 1.3.0.
   - Cada versión nueva de `GameSave` guarda una partida real, guardada por la app nueva, en `test/fixtures/partidas/vN.json`. Un test exige que haya una por cada versión y revisa que cada una se abra igual con cualquier versión más nueva. Esos tests no se borran nunca.
+- APK de release: `flutter build apk --release --split-per-abi` (al release se sube `app-arm64-v8a-release.apk`). **Siempre con `--split-per-abi`, desde la primera versión:** le suma 2000 al código de versión del APK de 64 bits. Si una versión sale con la opción y la siguiente sin ella, el código baja y Android no deja actualizar ("paquete no válido"). Pasó en gramonia-steps 1.2.1.
 - Nunca subir la keystore ni `key.properties`.
 - **Próximo paso:** un paquete Dart `gramonia_core` con lo que hoy está en gramonia-steps y sirve a todos (tema, `OutlinedText`, diálogos, variantes de género, música).
