@@ -1,6 +1,7 @@
 .dart_tool/
 .pub-cache/
 build/
+/apk/
 .flutter-plugins
 .flutter-plugins-dependencies
 android/.gradle/

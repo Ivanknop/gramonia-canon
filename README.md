@@ -24,6 +24,9 @@ Acá vive lo que es verdad en Gramonia: el mundo, los personajes, los lugares, M
 | `plantilla/` | Lo que se copia a un juego nuevo: devcontainer, `.gitignore` y `CLAUDE.md`. |
 | `tool/enlazar-skills.sh` | Enlaza las skills en `.claude/skills/` del juego. |
 | `tool/clean_checker.py` | Saca el fondo de cuadritos pintado (falsa transparencia) de los dibujos de Gemini. |
+| `tool/convert_art.py` | Pasa los dibujos de `arte/` a WebP sin fondo blanco, en `assets/`. Desde la raíz del juego: `python3 -I canon/tool/convert_art.py [id ...]`. |
+| `tool/make_loops.py` | Recorta un loop de cada tema de `arte/musica/` y lo pasa a OGG en `assets/music/`. Los temas van en `tool/loops.json` del juego. Desde la raíz del juego: `python3 -I canon/tool/make_loops.py [nombre ...]`. |
+| `tool/build_apk.sh` | Arma el APK en `apk/`, siempre con `--split-per-abi` y el nombre del juego. Desde la raíz del juego: `bash canon/tool/build_apk.sh debug\|release [nombre]`. |
 | `nuevo-proyecto.sh` / `nuevo-proyecto.ps1` | Crean un juego nuevo a partir de `plantilla/`. |
 | `LICENSE` | Derechos de autor del canon. Las tipografías tienen su propia licencia. |
 
