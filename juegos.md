@@ -26,5 +26,7 @@ Lo que comparten los juegos, para que se parezcan por dentro:
 - Todos los textos visibles en `lib/data/textos.dart`. Cifras e `id` en un archivo de datos en `lib/data/`.
 - Lógica en Dart puro con tests. Antes de terminar una tarea: `flutter analyze` y `flutter test`.
 - Las partidas nunca se pierden en una actualización: `GameSave.version` y migración con test.
+  - En `GameSave.decode`, lo que existe desde una versión se lee con `>=` (por ejemplo `if (version >= 9)`), nunca con `==`. Con `==`, la 1.3.1 de gramonia-steps habría borrado el capítulo 2 de las partidas de la 1.3.0.
+  - Cada versión nueva de `GameSave` guarda una partida real, guardada por la app nueva, en `test/fixtures/partidas/vN.json`. Un test exige que haya una por cada versión y revisa que cada una se abra igual con cualquier versión más nueva. Esos tests no se borran nunca.
 - Nunca subir la keystore ni `key.properties`.
 - **Próximo paso:** un paquete Dart `gramonia_core` con lo que hoy está en gramonia-steps y sirve a todos (tema, `OutlinedText`, diálogos, variantes de género, música).
