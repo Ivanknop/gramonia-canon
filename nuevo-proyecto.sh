@@ -99,6 +99,13 @@ cat > "$DEST/docs/diseno.md" <<EOF
 
 (completar)
 EOF
+cat > "$DEST/docs/codigo.md" <<EOF
+# Código de $NOMBRE
+
+## Versiones de la partida
+
+(completar: cada versión de GameSave y cómo se convierte la anterior)
+EOF
 
 CANON_URL="$(git -C "$CANON_DIR" remote get-url origin 2>/dev/null || true)"
 if [ -z "$CANON_URL" ]; then
@@ -146,6 +153,9 @@ echo
 echo "Listo: $DEST"
 echo
 echo "OJO: el applicationId de Android ($ORG.$NOMBRE_DART) no se puede cambiar después de publicar la app."
+echo
+echo "docs/ es local: docs/diseno.md queda solo en esta compu (hacele copia)."
+echo "A git van solo docs/codigo.md, docs/release-*.md y docs/glosario-*.md."
 
 if [ "$COMMITEADO" -eq 0 ]; then
   echo
