@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.dart_tool/
+packages/*/pubspec.lock
+packages/*/build/
