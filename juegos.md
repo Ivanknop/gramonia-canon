@@ -32,3 +32,8 @@ Lo que comparten los juegos, para que se parezcan por dentro:
 - Reloj inyectable: la hora sale de un `Clock` (`SystemClock` en la app, uno fijo en los tests), nunca de `DateTime.now()` suelto en la lógica. Los días se guardan como texto `aaaa-mm-dd` (`dateKey`), en hora local. Así se pueden probar el cambio de día, las rachas y los bonos.
 - Nunca subir la keystore ni `key.properties`.
 - **Próximo paso:** un paquete Dart `gramonia_core` con lo que hoy está en gramonia-steps y sirve a todos (tema, `OutlinedText`, diálogos, variantes de género, música).
+
+### Trampas conocidas
+
+- Las filas tocables (`ListTile`) adentro de un recuadro con fondo (`Container` con `color` o `decoration`) necesitan un `Material` transparente en el medio. Si no, no se ve el efecto al tocar.
+- En los tests, los avisos que aparecen o se van con fundido se esperan con `pumpAndSettle()`, no con un solo `pump()`.
