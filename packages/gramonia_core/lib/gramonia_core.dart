@@ -2,3 +2,4 @@
 library;
 
 export 'src/clock.dart';
+export 'src/genero.dart';
