@@ -23,7 +23,7 @@ Lo que comparten los juegos, para que se parezcan por dentro:
 
 - Flutter (Dart), solo Android, sin servidor: todo se guarda en el celular. APK compartido por link.
 - Devcontainer con Flutter + Android SDK de línea de comandos + JDK 17, sin Android Studio.
-- Todos los textos visibles en `lib/data/textos.dart`. Cifras e `id` en un archivo de datos en `lib/data/`.
+- Todos los textos visibles en `lib/data/textos.dart`, salvo los de los créditos, que son iguales en todos los juegos y vienen en `gramonia_core`. Cifras e `id` en un archivo de datos en `lib/data/`.
 - Lógica en Dart puro con tests. Antes de terminar una tarea: `flutter analyze` y `flutter test`.
 - Las partidas nunca se pierden en una actualización: `GameSave.version` y migración con test.
   - En `GameSave.decode`, lo que existe desde una versión se lee con `>=` (por ejemplo `if (version >= 9)`), nunca con `==`. Con `==`, la 1.3.1 de gramonia-steps habría borrado el capítulo 2 de las partidas de la 1.3.0.

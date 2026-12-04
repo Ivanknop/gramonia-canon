@@ -14,7 +14,7 @@ Es una app hecha por Iván: explicá los pasos en español simple.
 
 ## Reglas
 
-- Todos los textos visibles en `lib/data/textos.dart`. Cifras e `id` en un archivo de datos en `lib/data/`.
+- Todos los textos visibles en `lib/data/textos.dart`, salvo los de los créditos, que son iguales en todos los juegos y vienen en `gramonia_core`. Cifras e `id` en un archivo de datos en `lib/data/`.
 - La lógica del juego en Dart puro, sin Flutter, con tests unitarios.
 - Antes de terminar una tarea: `flutter analyze` y `flutter test` sin errores.
 - Ninguna actualización puede perder el progreso guardado: `GameSave.version` y migración con test. En `GameSave.decode`, lo nuevo se lee con `>=`, nunca con `==`. Cada versión de `GameSave` deja una partida real en `test/fixtures/partidas/vN.json`, y un test revisa que todas se abran igual con las versiones más nuevas. Esos tests no se borran nunca.
