@@ -18,6 +18,7 @@ Es una app hecha por Iván: explicá los pasos en español simple.
 - La lógica del juego en Dart puro, sin Flutter, con tests unitarios.
 - Antes de terminar una tarea: `flutter analyze` y `flutter test` sin errores.
 - Ninguna actualización puede perder el progreso guardado: `GameSave.version` y migración con test. En `GameSave.decode`, lo nuevo se lee con `>=`, nunca con `==`. Cada versión de `GameSave` deja una partida real en `test/fixtures/partidas/vN.json`, y un test revisa que todas se abran igual con las versiones más nuevas. Esos tests no se borran nunca.
+- Reloj inyectable: la hora sale de un `Clock` (`SystemClock` en la app, uno fijo en los tests), nunca de `DateTime.now()` suelto en la lógica. Los días se guardan como texto `aaaa-mm-dd` (`dateKey`), en hora local. Así se pueden probar el cambio de día, las rachas y los bonos.
 - Nunca subir al repo la keystore ni `key.properties`.
 
 ## Reglas propias de este juego
