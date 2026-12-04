@@ -2,8 +2,9 @@
 
 | Juego | Repo | Línea temporal | Estado |
 | --- | --- | --- | --- |
-| **Caminando por Gramonia** (gramonia-steps) | https://github.com/Ivanknop/gramonia-steps | Línea de la tormenta | Capítulo 1 publicado (1.2.1) |
-| **Colores de Gramonia** (pintar por números) | (por crear) | Línea de los colores | En diseño |
+| **Caminando por Gramonia** (gramonia-steps) | https://github.com/Ivanknop/gramonia-steps | Línea de la tormenta | Capítulos 1 y 2 publicados (1.3.1) |
+| **Colores de Gramonia** (pintar por números) | https://github.com/Ivanknop/gramonia-color | Línea de los colores | Publicado (1.2.0) |
+| **Gramonia Focus** (app de concentración) | https://github.com/Ivanknop/gramonia-focus | Línea de los cuentos | En desarrollo (0.3.0) |
 
 ## Qué aportó cada uno
 
@@ -12,6 +13,9 @@ Se avanza caminando en la vida real. Aportó: Sofía como protagonista y su cape
 
 ### Colores de Gramonia
 Pintar por números. Mututu robó los colores a cuadros de toda índole; cada cuadro completado revela una pieza de un bioma de Gramonia (ver `universo/lugares.md`).
+
+### Gramonia Focus
+App de concentración. Elegís cuántos minutos te concentrás, las apps que elijas descansan, y cada sesión le da a Magalí cosas para las aventuras de Gramonia. La primera aventura es la torta de cumpleaños del Rocanón, del cuento "El cumpleaños más esperado".
 
 ## Stack común
 
