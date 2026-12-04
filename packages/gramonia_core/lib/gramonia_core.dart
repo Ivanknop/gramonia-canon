@@ -3,3 +3,4 @@ library;
 
 export 'src/clock.dart';
 export 'src/genero.dart';
+export 'src/theme.dart';
