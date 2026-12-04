@@ -1,6 +1,7 @@
 .dart_tool/
 .pub-cache/
 build/
+/apk/
 .flutter-plugins
 .flutter-plugins-dependencies
 android/.gradle/
@@ -12,9 +13,14 @@ android/local.properties
 android/key.properties
 # Copia de la clave de debug (la restaura .devcontainer/post-create.sh)
 .devcontainer/android-keys/
-# docs/ va a git (el diseño del juego tiene que tener copia), menos la
-# salida de keytool, que puede tener contraseñas.
-docs/keys
+# docs/ es local: a git van solo las notas de las releases, el glosario del
+# juego (glosario-<juego>.md) y docs/codigo.md (notas del código, con las
+# versiones de la partida y cómo se convierte cada una).
+# docs/keys (la salida de keytool, puede tener contraseñas) nunca se sube.
+docs/*
+!docs/release-*.md
+!docs/glosario-*.md
+!docs/codigo.md
 arte/
 # Enlaces a las skills del canon (los crea canon/tool/enlazar-skills.sh).
 # En Windows, los symlinks commiteados se rompen al clonar.

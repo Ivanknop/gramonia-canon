@@ -19,7 +19,7 @@ Usala cuando Iván pida "limpiá los comentarios", "borrá lo que sobra de teste
 
 1. Corré `python3 -I canon/skills/gramonia-limpiar-codigo/comentarios.py` (por defecto revisa `lib test tool`; se le pueden pasar otras carpetas). Lista los bloques de comentario de más de 200 caracteres, con el archivo, la línea y el largo. Si no encuentra ninguno, sale con código 0.
 2. Solo se comenta lo que define un modelo de datos: la clase y sus campos, con `///`. En el resto del código, si un comentario explica qué hace un bloque, poné un nombre de función o de variable claro y borrá el comentario.
-3. Ningún bloque de comentario puede pasar los 200 caracteres. Se cuentan todas las líneas seguidas, sin las barras ni los espacios del principio. Si hace falta explicar más, va a `docs/`.
+3. Ningún bloque de comentario puede pasar los 200 caracteres. Se cuentan todas las líneas seguidas, sin las barras ni los espacios del principio. Si hace falta explicar más, va a `docs/codigo.md`, que sí va a git (el resto de `docs/` queda solo en la compu). Si el archivo no existe, crealo.
 4. Se quedan siempre: `// ignore:` y `// ignore_for_file:`, los textos que pide una licencia y los comentarios de modelo de hasta 200 caracteres.
 5. Si un comentario guarda algo pendiente o una decisión ("REVISAR CON REGI", "a confirmar", un TODO), antes de borrarlo pasalo a `docs/pendientes.md`, con el archivo de donde salió. Si el archivo no existe, crealo.
 6. Vale para `lib/`, `test/` y `tool/`: Dart, Python y shell.

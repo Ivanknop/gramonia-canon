@@ -18,7 +18,16 @@
 - Personajes: fondo transparente, WebP. Animados: WebP animado (desde GIF). Están en `assets/personajes/`.
 - Fondos de lugares: WebP vertical para celular.
 - Nombre de archivo = `id` del personaje o lugar, en minúscula y con guion bajo.
-- **(a completar)**: el prompt base que se usa en Gemini para que todos los dibujos tengan el mismo estilo.
+
+### Prompt base para Gemini
+
+Así todos los dibujos tienen el mismo estilo (de gramonia-steps):
+
+- **Personajes:** ilustración de cuento infantil, estilo cartoon tierno, contorno marrón oscuro, textura suave de lápiz de color, colores cálidos, cuerpo entero, fondo blanco liso, sin texto.
+- **Objetos:** ícono de cuento infantil, cartoon, contorno oscuro grueso, textura de lápiz de color, brillo dorado suave alrededor y algunos destellos, centrado, fondo blanco liso, sin texto. Se ve chico en el celular: formas simples y claras.
+- **Fondos:** ilustración vertical de cuento infantil para celular (9:16), estilo cartoon pintado, contorno marrón suave, colores cálidos y luminosos, sin personajes, sin texto.
+- Adjuntá con cada prompt un dibujo de referencia del mismo tipo (un personaje, un objeto o un fondo que ya esté).
+- Personajes y objetos se piden con fondo blanco liso: `canon/tool/convert_art.py` lo saca. Si el dibujo sale con texto o letras, pedilo de nuevo "sin texto".
 
 ## Créditos
 
@@ -27,3 +36,5 @@
 ## Música
 
 - Loops en OGG, generados con Gemini. En gramonia-steps: intro, aventura, tensión y final.
+- Para loops, pedirle a Gemini temas de 2 o 3 minutos, parejos: mismo tempo e instrumentos todo el tema, sin intro ni final. Así `canon/tool/make_loops.py` encuentra un buen corte.
+- **(a confirmar: Iván lo agrega)**: el prompt base que se usa en Gemini para la música.

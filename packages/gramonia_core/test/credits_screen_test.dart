@@ -1,0 +1,104 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:gramonia_core/gramonia_core.dart';
+import 'package:material_ui/material_ui.dart';
+
+void main() {
+  Widget app(Widget home) => MaterialApp(theme: gameTheme(), home: home);
+
+  testWidgets('el juego, los autores, el link y el botón de licencias', (
+    tester,
+  ) async {
+    final opened = <Uri>[];
+    await tester.pumpWidget(
+      app(
+        CreditsScreen(
+          gameName: 'Juego de prueba',
+          version: '0.1.0',
+          background: 'assets/no_esta.webp',
+          openLink: (link) async {
+            opened.add(link);
+            return true;
+          },
+        ),
+      ),
+    );
+    // Sin logo: el nombre con contorno (dos textos, el trazo y el relleno).
+    expect(find.text('Juego de prueba'), findsNWidgets(2));
+    // Todo entra en una sola pantalla: no hay nada para desplazar.
+    expect(find.byType(ListView), findsNothing);
+    expect(find.byType(SingleChildScrollView), findsNothing);
+    final screen = tester.view.physicalSize / tester.view.devicePixelRatio;
+    for (final texto in [
+      creditosSubtitulo,
+      creditosHistoriaTitulo,
+      creditosHistoria,
+      creditosBlogBoton,
+      creditosBlog,
+      creditosIA,
+      creditosLicencias,
+    ]) {
+      expect(find.text(texto), findsOneWidget, reason: texto);
+      expect(
+        tester.getRect(find.text(texto)).bottom,
+        lessThanOrEqualTo(screen.height),
+        reason: texto,
+      );
+    }
+
+    await tester.tap(find.text(creditosBlogBoton));
+    expect(opened, [Uri.parse(creditosBlog)]);
+
+    await tester.tap(find.text(creditosLicencias));
+    await tester.pumpAndSettle();
+    expect(find.byType(LicensePage), findsOneWidget);
+    expect(find.text('Juego de prueba'), findsWidgets);
+    expect(find.text(creditosVersion('0.1.0')), findsOneWidget);
+  });
+
+  testWidgets('con logo, se usa ese', (tester) async {
+    await tester.pumpWidget(
+      app(
+        const CreditsScreen(
+          gameName: 'Juego de prueba',
+          version: '0.1.0',
+          background: 'assets/no_esta.webp',
+          logo: Text('LOGO'),
+        ),
+      ),
+    );
+    expect(find.text('LOGO'), findsOneWidget);
+    expect(find.text('Juego de prueba'), findsNothing);
+  });
+
+  testWidgets('show: avisa al abrir y al cerrar (para la música)', (
+    tester,
+  ) async {
+    final eventos = <String>[];
+    await tester.pumpWidget(
+      app(
+        Builder(
+          builder: (context) => TextButton(
+            onPressed: () => CreditsScreen.show(
+              context,
+              gameName: 'Juego de prueba',
+              version: '0.1.0',
+              background: 'assets/no_esta.webp',
+              onOpen: () => eventos.add('abrir'),
+              onClose: () => eventos.add('cerrar'),
+            ),
+            child: const Text('Créditos del juego'),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('Créditos del juego'));
+    await tester.pumpAndSettle();
+    expect(find.byType(CreditsScreen), findsOneWidget);
+    expect(eventos, ['abrir']);
+
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.byType(CreditsScreen), findsNothing);
+    expect(eventos, ['abrir', 'cerrar']);
+  });
+}

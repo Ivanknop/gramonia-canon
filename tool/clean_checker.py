@@ -4,7 +4,7 @@
 
 Algunos dibujos generados traen el damero gris y blanco "pintado" en vez de
 transparencia de verdad. Esto lo pasa a blanco (y la neblina que está encima,
-a semitransparente sobre blanco), para que después la herramienta de conversión del juego lo
+a semitransparente sobre blanco), para que después canon/tool/convert_art.py lo
 recorte como a los demás. Revisar el resultado a ojo.
 """
 import sys

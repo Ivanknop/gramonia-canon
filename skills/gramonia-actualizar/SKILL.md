@@ -25,8 +25,8 @@ Reglas para todo: ninguna actualización puede perder la partida guardada; `flut
 
 ## Sacar una versión nueva de un juego
 
-1. Si cambió lo que se guarda: subí `GameSave.version`, migrá en `GameSave.decode` y sumá un test que cargue una partida real de la versión anterior. Los tests de partidas viejas no se borran nunca.
+1. Si cambió lo que se guarda: subí `GameSave.version`, migrá en `GameSave.decode` y sumá un test que cargue una partida real de la versión anterior. En `GameSave.decode`, lo que existe desde una versión se lee con `>=` (por ejemplo `if (version >= 9)`), nunca con `==`. Guardá una partida real con la app nueva en `test/fixtures/partidas/vN.json`: un test exige una por cada versión y revisa que cada una se abra igual con cualquier versión más nueva. Los tests de partidas viejas no se borran nunca.
 2. Subí `version` en `pubspec.yaml` (nombre y código). Si el juego tiene un archivo de versión en `lib/data/`, subilo también.
 3. `flutter analyze` y `flutter test`. Después probá en el celular instalando encima de la versión anterior, sin desinstalar: la partida tiene que seguir.
-4. `flutter build apk --release --split-per-abi`. Al release de GitHub se sube `app-arm64-v8a-release.apk`. Siempre con `--split-per-abi`: si una versión sale sin esa opción, el código de versión baja y Android no deja actualizar.
+4. `bash canon/tool/build_apk.sh release` (no `flutter build apk` a mano). Al release de GitHub se sube el APK de 64 bits que queda en `apk/` (`app-<juego>-<versión>-release.apk`). **Siempre con `--split-per-abi`, desde la primera versión:** le suma 2000 al código de versión del APK de 64 bits. Si una versión sale con la opción y la siguiente sin ella, el código baja y Android no deja actualizar ("paquete no válido"). Pasó en gramonia-steps 1.2.1.
 5. Notas de la versión en `docs/` y un tag. Push solo cuando Iván lo pida.

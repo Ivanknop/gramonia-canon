@@ -117,6 +117,7 @@ Set-FileNoBom $ProyectoEnv "NOMBRE=$Nombre`nNOMBRE_DART=$NombreDart`nORG=$Org`n"
 $DocsDir = Join-Path $Dest "docs"
 New-Item -ItemType Directory -Force -Path $DocsDir | Out-Null
 Set-FileNoBom (Join-Path $DocsDir "diseno.md") "# Diseño de $Nombre`n`n(completar)`n"
+Set-FileNoBom (Join-Path $DocsDir "codigo.md") "# Código de $Nombre`n`n## Versiones de la partida`n`n(completar: cada versión de GameSave y cómo se convierte la anterior)`n"
 
 $CanonUrl = (git -C $CanonDir remote get-url origin 2>$null)
 if (-not $CanonUrl) {
@@ -162,6 +163,9 @@ Write-Host ""
 Write-Host "Listo: $Dest"
 Write-Host ""
 Write-Host "OJO: el applicationId de Android ($Org.$NombreDart) no se puede cambiar después de publicar la app."
+Write-Host ""
+Write-Host "docs/ es local: docs/diseno.md queda solo en esta compu (hacele copia)."
+Write-Host "A git van solo docs/codigo.md, docs/release-*.md y docs/glosario-*.md."
 
 if (-not $Commiteado) {
   Write-Host ""
