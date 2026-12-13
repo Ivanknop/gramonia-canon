@@ -9,7 +9,7 @@
 ## Qué aportó cada uno
 
 ### Caminando por Gramonia
-Se avanza caminando en la vida real. Aportó: Sofía como protagonista y su caperuza lila, la abuelita, Papá, el Hada Madrina, los dragones, el Lobo de la tienda, el viejo marinero, el Muelle, Mututu despierto y su tormenta, la Pluma del Rocanón, el hormigués.
+Se avanza caminando en la vida real. Aportó: Sofía como protagonista y su caperuza lila, la abuelita, Papá, el Hada Madrina, los dragones, el Lobo de la tienda, el viejo marinero, el Muelle, Mututu despierta y su tormenta, la Pluma del Rocanón, el hormigués.
 
 ### Colores de Gramonia
 Pintar por números. Mututu robó los colores a cuadros de toda índole; cada cuadro completado revela una pieza de un bioma de Gramonia (ver `universo/lugares.md`).
