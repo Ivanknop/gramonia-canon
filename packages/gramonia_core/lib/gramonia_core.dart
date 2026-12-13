@@ -2,8 +2,7 @@
 /// partidas se importa aparte: package:gramonia_core/testing.dart.
 library;
 
-export 'src/clock.dart';
+export 'logica.dart';
 export 'src/credits_screen.dart';
-export 'src/genero.dart';
 export 'src/textos_creditos.dart';
 export 'src/theme.dart';

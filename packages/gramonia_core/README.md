@@ -46,7 +46,7 @@ Música, diálogos (`Linea`, `DialogueView`) y widgets (`Panel`, `GameImage`…)
              weight: 800
    ```
 
-3. En el código: `import 'package:gramonia_core/gramonia_core.dart';`. Al arrancar, `registerFontLicenses(nunitoLicense: ..., luckiestGuyLicense: ...)` con las rutas de los `.txt` de arriba.
+3. En el código: `import 'package:gramonia_core/gramonia_core.dart';`. En la lógica en Dart puro (sin Flutter), `import 'package:gramonia_core/logica.dart';`: trae solo el reloj, el género y el nombre. Al arrancar, `registerFontLicenses(nunitoLicense: ..., luckiestGuyLicense: ...)` con las rutas de los `.txt` de arriba.
 
 4. En los tests de la partida:
 
