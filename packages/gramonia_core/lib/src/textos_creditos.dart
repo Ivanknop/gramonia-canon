@@ -10,6 +10,11 @@ const creditosSubtitulo = 'Basado en los Cuentos de Gramonia';
 const creditosHistoriaTitulo = 'Historia y personajes';
 const creditosHistoria = 'Iván y Regina Knopoff';
 
+/// Los autores, con los coautores propios de un juego si los tiene (Iván
+/// decide quién va en cada juego).
+String creditosHistoriaCon(String? coautores) =>
+    coautores == null ? creditosHistoria : '$creditosHistoria y $coautores';
+
 const creditosBlog = 'https://cuentosdegramonia.substack.com/';
 const creditosBlogBoton = 'Leer los cuentos';
 

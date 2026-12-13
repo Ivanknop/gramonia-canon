@@ -59,12 +59,7 @@ Map<String, String> testPartidasGuardadas<T>({
       test('$name se abre igual con cualquier versión más nueva', () {
         final partida = leer(json);
         final guardada = versionDe(json);
-        for (final v in {
-          guardada + 1,
-          versionActual,
-          versionActual + 1,
-          99,
-        }) {
+        for (final v in {guardada + 1, versionActual, versionActual + 1, 99}) {
           if (v < guardada) continue;
           expect(leer(conVersion(json, v)), partida, reason: 'v$v');
         }

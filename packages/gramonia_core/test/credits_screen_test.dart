@@ -55,6 +55,20 @@ void main() {
     expect(find.text(creditosVersion('0.1.0')), findsOneWidget);
   });
 
+  testWidgets('con coautores, van después de Iván y Regina', (tester) async {
+    await tester.pumpWidget(
+      app(
+        const CreditsScreen(
+          gameName: 'Juego de prueba',
+          version: '0.1.0',
+          background: 'assets/no_esta.webp',
+          coautores: 'Lucía Girotti',
+        ),
+      ),
+    );
+    expect(find.text('Iván y Regina Knopoff y Lucía Girotti'), findsOneWidget);
+  });
+
   testWidgets('con logo, se usa ese', (tester) async {
     await tester.pumpWidget(
       app(
