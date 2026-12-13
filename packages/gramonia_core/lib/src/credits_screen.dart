@@ -19,6 +19,7 @@ class CreditsScreen extends StatelessWidget {
     required this.version,
     required this.background,
     this.logo,
+    this.coautores,
     this.openLink = _openInBrowser,
   });
 
@@ -34,6 +35,10 @@ class CreditsScreen extends StatelessWidget {
   /// El logo del juego, en chico. Si no viene, el nombre con contorno.
   final Widget? logo;
 
+  /// Quienes escribieron la historia de este juego con Iván y Regina, si
+  /// los hay (por ejemplo `Lucía Girotti` en Gramonia Focus).
+  final String? coautores;
+
   /// Para los tests: en vez de abrir el navegador.
   final LinkOpener openLink;
 
@@ -45,6 +50,7 @@ class CreditsScreen extends StatelessWidget {
     required String version,
     required String background,
     Widget? logo,
+    String? coautores,
     VoidCallback? onOpen,
     VoidCallback? onClose,
   }) {
@@ -57,6 +63,7 @@ class CreditsScreen extends StatelessWidget {
               version: version,
               background: background,
               logo: logo,
+              coautores: coautores,
             ),
           ),
         )
@@ -113,7 +120,7 @@ class CreditsScreen extends StatelessWidget {
                       ),
                     ),
                     Text(
-                      creditosHistoria,
+                      creditosHistoriaCon(coautores),
                       textAlign: TextAlign.center,
                       style: text.titleLarge?.copyWith(color: Colors.white),
                     ),
@@ -171,10 +178,8 @@ class _NameLogo extends StatelessWidget {
   Widget build(BuildContext context) {
     return OutlinedText(
       name,
-      style: Theme.of(context).textTheme.headlineMedium!.copyWith(
-        color: const Color(0xFFFFE08A),
-        height: 1.1,
-      ),
+      style: Theme.of(context).textTheme.headlineMedium!
+          .copyWith(color: const Color(0xFFFFE08A), height: 1.1),
     );
   }
 }
