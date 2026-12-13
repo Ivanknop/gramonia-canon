@@ -17,7 +17,7 @@ Pintar por números. Mututu robó los colores a cuadros de toda índole; cada cu
 Aportó (todo **(a confirmar)**): cuadros de los cuentos (el Árbol Mágico de noche, el cumpleaños del Rocanón en el Árbol, el Pozo Sanador, Todos los caminos, Cleo quiere dormir, Timoteo y su caperuza, la Caperucita pirata, el Rocanón en la copa, León y Kiribiki, Alma y sus alas); Alma en la Montaña Dragón (confirmado por Iván); la casa de la abuelita en la Tierra de las Caperucitas y el refugio de Papá en la Ciudad (decidido por Iván), y el cumpleaños del Rocanón en el Bosque Mágico (decidido por Iván); la Ciudad linda con el Muelle; el Pozo Sanador ubicado en el Bosque Mágico; la Caperucita pirata.
 
 ### Gramonia Focus
-App de concentración. Elegís cuántos minutos te concentrás, las apps que elijas descansan, y cada sesión le da a Magalí cosas para las aventuras de Gramonia. La primera aventura es la torta de cumpleaños del Rocanón, del cuento "El cumpleaños más esperado".
+App de concentración. Elegís cuántos minutos te concentrás, las apps que elijas descansan, y cada sesión le da a Magalí cosas para las aventuras de Gramonia. La primera aventura es la torta de cumpleaños del Rocanón, del cuento "El cumpleaños más esperado". Aportó: Magalí como protagonista, la Línea de los cuentos (el presente) y el cuento pasado al canon (Anita, Vaca y Toro, Mono, las Hadas, los Animales, las SirenaHadas, el Lobo del Desierto, los Lobos del Río y de la Laguna, los Ancianos).
 
 ## Stack común
 

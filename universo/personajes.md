@@ -15,6 +15,10 @@ Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de arch
 - **Viejo marinero** del Muelle: conoce el mar desde hace muchos años ("olor a sal y botas mojadas"). Sabe que solo los dragones calman la tormenta y lo cuenta como adivinanza: "unos que tienen alas enormes y aman las cosas que brillan". Todavía no tiene dibujo. *(Caminando por Gramonia)*
 - **Mututu**: ver `mututu.md`.
 
+## De Gramonia Focus
+
+- **Magalí** (`magali`, `magali_triste`): niña que va a la escuela. Protagonista de Gramonia Focus (no es Sofía): cada vez que quien juega se concentra, junta cosas para las aventuras. En la torta del Rocanón ayuda a cada grupo a juntar su parte. *(Gramonia Focus, decidido por Iván, 2026-12-13)*
+
 ## De los cuentos
 
 - **León**: trabaja en la oficina de correos del Reino Animal. *(León y el queso, "el cuento que inicia todo Gramonia")*
@@ -25,5 +29,13 @@ Formato: **Nombre**: quién es. *(de dónde sale)*. El `id` es el nombre de arch
 - **La Caperucita pirata**: Caperucita de caperuza lila vestida de pirata (parche, garfio y loro), navega rumbo a las Islas Arcoíris. ¿Es Sofía? **(a confirmar)** *(Colores de Gramonia, dibujo `caperucita_pirata`)*
 - **Timoteo**: lobito feroz que quiere ser Caperucita por un día. Su Caperucita es la Caperucita Verde Oliva. *(Timoteo quiere una caperuza)*
 - **Aurora**: joven humana. Una vez el Árbol fue dañado por algo que tiene que ver con ella; es una historia todavía no contada. *(El Árbol que sostiene Gramonia)*
+- **Anita** (`anita`): el Hada que sabe prender velas; prende las del cumpleaños del Rocanón. *(cuento: El cumpleaños más esperado)*
+- **Vaca y Toro** (`vaca_toro`): mellizos, los pasteleros del Reino Animal. Dirigen la cocina de la torta del Rocanón. ¿Es la misma Vaca de "León y el queso"? **(a confirmar)** *(cuento: El cumpleaños más esperado)*
+- **Mono** (`mono`): ayuda a mezclar y amasar la torta. *(cuento: El cumpleaños más esperado)*
+- **Hadas** (`hadas`): juntan el néctar de fruta silvestre para la torta del Rocanón. *(cuento: El cumpleaños más esperado)*
+- **Animales** (`animales`): los del Reino Animal compran la leche para la torta. *(cuento: El cumpleaños más esperado)*
+- **SirenaHadas** (`sirenahadas`): juntan caracolas en la costa y en el fondo del mar. *(cuento: El cumpleaños más esperado)*
+- **Lobo del Desierto** (`lobo_desierto`) y **Lobos del Río y de la Laguna** (`lobos_rio_laguna`): Lobos guardianes. Consiguen el chocolate y preparan los rellenos de la torta del Rocanón. *(cuento: El cumpleaños más esperado)*
+- **Los Ancianos** (`ancianos`): los primeros habitantes de Gramonia. Se reúnen una vez por año. *(cuento: El cumpleaños más esperado)*
 - **Alma** (cuento escrito por Regi), **Anastasia**, **Tomás**: protagonistas de cuentos todavía no pasados al canon. **(a completar leyendo los cuentos)**
 - **Alma**: dragona de escamas violetas que también tiene una versión humana: chica de pelo lila con alas de dragón violetas (así aparece en el dibujo `alma`). Vive en la Montaña Dragón (Iván le dice también "Reino Dragón"). Confirmado por Iván, 2026-11-24. *(Colores de Gramonia, dibujo `alma`)*

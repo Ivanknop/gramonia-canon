@@ -20,6 +20,8 @@ Fuentes: los cuentos (marcados *cuento*) y los juegos (marcados con su nombre). 
 ## El cielo
 
 - En Gramonia, las estrellas no son estrellas: son plumas del Rocanón. *(cuento)*
+- En Gramonia pasa un año cada vez que el Rocanón da una vuelta. El Rocanón le da luz a todos. *(cuento: El cumpleaños más esperado)*
+- El corazón de la Montaña Dragón es el lugar más caliente de Gramonia: ahí se hornearon los 49 pisos de la torta del Rocanón. *(cuento: El cumpleaños más esperado)*
 - Una pluma del Rocanón puede calmar a Mututu. *(Caminando por Gramonia)*
 
 ## Caperucitas y Lobos
