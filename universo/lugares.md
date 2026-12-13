@@ -5,11 +5,9 @@ El `id` entre paréntesis es el que usan los juegos (no se cambia: queda guardad
 | Lugar | Bioma | Qué se sabe | Fuente |
 | --- | --- | --- | --- |
 | **Árbol Mágico** | árbol / cielo | Centro de la isla. Su copa es el cielo. Arriba anida el Rocanón. | cuento; Caminando |
-| **Bosque Mágico** (el Bosque del Árbol) | bosque | Rodea al Árbol. Todo se parece. Viven las hormigas guardianas. Tiene su Lobo. | cuento; Caminando |
+| **Bosque Mágico** (el Bosque del Árbol) | bosque | Rodea al Árbol. Todo se parece. Viven las hormigas guardianas. Tiene su Lobo. Es el único bosque de los cuentos: no hay un "Bosque de las Caperucitas" aparte (decidido por Iván, 2026-12-13). | cuento; Caminando |
 | **Pozo Sanador** | pozo en el bosque | Pozo de agua que sana, con techito de madera; lo rodean hormigas. En Colores de Gramonia está en el Bosque Mágico **(a confirmar)**. | cuento: Tomás y el Pozo Sanador; (Colores de Gramonia) |
-| **Campo de Caperucitas** | campo de flores | Jardín de la abuelita de Sofía, flores amarillas y lilas. | cuento; Caminando (`jardin_abuelita`) |
-| **Bosque de las Caperucitas** | bosque | Mencionado en los cuentos. ¿Es el mismo que el Campo? **(a confirmar)** | cuento |
-| **Tierra de las Caperucitas** | tierra de caperuzas | Caperuzas de todos los colores, a rayas, con lunares… y una que cambia con "panqueque". Ahí está la casa de la abuelita (decidido por Iván). ¿Es el Campo o el Bosque de las Caperucitas? **(a confirmar)** | Colores (`tierra-de-las-caperucitas`) |
+| **Campo de Caperucitas** (o **Tierra de las Caperucitas**: es el mismo lugar, decidido por Iván, 2026-12-13) | campo de flores | Jardín y casa de la abuelita de Sofía, flores amarillas y lilas. Caperuzas de todos los colores, a rayas, con lunares… y una que cambia con "panqueque". | cuento; Caminando (`jardin_abuelita`); Colores (`tierra-de-las-caperucitas`) |
 | **Prado de las Hadas** | prado | Donde viven las hadas. | cuento |
 | **Ciudad de Gramonia** | ciudad | Edificios brillantes y trenes velocísimos. Vive Papá. | cuento; Caminando |
 | **Reino Animal** | ciudad de animales | La gran ciudad de animales: correo, policía, tiendas. | cuento |

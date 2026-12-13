@@ -10,7 +10,7 @@ Cómo se escribe cada cosa, con mayúsculas y tildes.
 - **Gobi**: el Lobito Guardián.
 - **gramonil**: de Gramonia. "el mundo gramonil".
 - **hormigués**: el idioma de las hormigas (se baila).
-- **Isla Negra**, **Islas Arcoíris**, **Montaña Dragón**, **Mar Dragón**, **Océano Sin Fin**, **Campo de Caperucitas**, **Prado de las Hadas**, **Reino Animal**, **Ciudad**, **Muelle**, **Bosque Mágico**, **Tierra de las Caperucitas**, **Reino Helado**, **la Costa**.
+- **Isla Negra**, **Islas Arcoíris**, **Montaña Dragón**, **Mar Dragón**, **Océano Sin Fin**, **Campo de Caperucitas** (o **Tierra de las Caperucitas**: es lo mismo), **Prado de las Hadas**, **Reino Animal**, **Ciudad**, **Muelle**, **Bosque Mágico** (el bosque que rodea al Árbol), **Reino Helado**, **la Costa**.
 - **Lobo guardián**: el único Lobo de cada zona. "el Lobo del Bosque".
 - **Mututu**: sin artículo. "Mututu despertó".
 - **Rocanón**: con tilde. "el Rocanón", "la Pluma del Rocanón".
