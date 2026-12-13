@@ -17,6 +17,6 @@ Al sumar un cuento al canon, marcarlo como pasado (✓) y llevar a los otros arc
 | 2026-08-12 | [Timoteo quiere una caperuza](https://cuentosdegramonia.substack.com/p/timoteo-quiere-una-caperuza) | ✓ |
 | 2026-08-20 | [Aguas misteriosas](https://cuentosdegramonia.substack.com/p/aguas-misteriosas) | |
 | 2026-09-03 | [Cleo quiere dormir](https://cuentosdegramonia.substack.com/p/cleo-quiere-dormir) | ✓ |
-| 2026-10-20 | [El cumpleaños más esperado](https://cuentosdegramonia.substack.com/p/el-cumpleanos-mas-esperado) | |
+| 2026-10-20 | [El cumpleaños más esperado](https://cuentosdegramonia.substack.com/p/el-cumpleanos-mas-esperado) | ✓ |
 
 Iván también guarda los cuentos en su compu (en gramonia-steps, `arte/cuentos/`, fuera de git). Se pueden sumar en una carpeta `cuentos/` de este repo.

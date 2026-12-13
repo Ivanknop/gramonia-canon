@@ -6,6 +6,7 @@ El `id` entre paréntesis es el que usan los juegos (no se cambia: queda guardad
 | --- | --- | --- | --- |
 | **Árbol Mágico** | árbol / cielo | Centro de la isla. Su copa es el cielo. Arriba anida el Rocanón. | cuento; Caminando |
 | **Bosque Mágico** (el Bosque del Árbol) | bosque | Rodea al Árbol. Todo se parece. Viven las hormigas guardianas. Tiene su Lobo. | cuento; Caminando |
+| **Pozo Sanador** | pozo en el bosque | Pozo de agua que sana, con techito de madera; lo rodean hormigas. En Colores de Gramonia está en el Bosque Mágico **(a confirmar)**. | cuento: Tomás y el Pozo Sanador; (Colores de Gramonia) |
 | **Campo de Caperucitas** | campo de flores | Jardín de la abuelita de Sofía, flores amarillas y lilas. | cuento; Caminando (`jardin_abuelita`) |
 | **Bosque de las Caperucitas** | bosque | Mencionado en los cuentos. ¿Es el mismo que el Campo? **(a confirmar)** | cuento |
 | **Prado de las Hadas** | prado | Donde viven las hadas. | cuento |
