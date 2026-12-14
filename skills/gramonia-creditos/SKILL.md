@@ -12,7 +12,7 @@ CreditsScreen.show(
   context,
   gameName: 'Caminando por Gramonia',
   version: appVersion,
-  background: 'assets/backgrounds/mapa.webp',
+  background: 'assets/fondos/mapa.webp',
   logo: const GameLogo(...), // opcional: si no viene, el nombre con contorno
   coautores: 'Lucía Girotti', // opcional: solo si Iván lo decidió para este juego
   extras: ['Ícono de la manito: Magnific'], // opcional: líneas propias, en chiquito
