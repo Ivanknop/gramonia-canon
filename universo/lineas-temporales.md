@@ -1,6 +1,6 @@
 # Líneas temporales
 
-Los juegos pueden pasar en distintas líneas temporales de Gramonia. Lo que dice `mundo.md` vale para todas. Lo que pasa en un juego vale solo en su línea, salvo que se diga otra cosa.
+Los juegos pueden pasar en distintas líneas temporales de Gramonia. Lo que dice [`mundo.md`](mundo.md) vale para todas. Lo que pasa en un juego vale solo en su línea, salvo que se diga otra cosa.
 
 | Línea | Juego | Qué pasa |
 | --- | --- | --- |

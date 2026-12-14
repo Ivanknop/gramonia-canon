@@ -6,18 +6,21 @@ Desde la raíz del juego (opcional: solo algunos id):
 
 Carpetas, iguales en todos los juegos (si una no existe, se saltea):
 
-- arte/objetos/<id>.jpeg     -> assets/items/<id>.webp       (256×256)
-- arte/personajes/<id>.jpeg  -> assets/characters/<id>.webp  (512×512)
-- arte/personajes/<id>.gif   -> assets/characters/<id>.webp  (animado, 512×512)
-- arte/lugares/<etapa>.gif   -> assets/places/<etapa>.webp   (animado, pantalla
+- arte/objetos/<id>.jpeg     -> assets/objetos/<id>.webp     (256×256)
+- arte/personajes/<id>.jpeg  -> assets/personajes/<id>.webp  (512×512)
+- arte/personajes/<id>.gif   -> assets/personajes/<id>.webp  (animado, 512×512)
+- arte/fondos/<id>.jpeg      -> assets/fondos/<id>.webp      (1080 de ancho;
+  solo si se pasa su id: hay juegos con fondos hechos a mano)
+- arte/fondos/<id>.gif       -> assets/fondos/<id>.webp      (animado; ídem)
+- arte/lugares/<etapa>.gif   -> assets/lugares/<etapa>.webp  (animado, pantalla
   de llegada; el nombre es el id de la etapa, por ejemplo puerto.gif)
 
-Saca el fondo blanco solo en la zona clara que toca el borde (lo blanco de
-adentro del dibujo queda), y deja el brillo de alrededor semitransparente.
-Los PNG que ya traen transparencia se usan tal cual.
+En objetos y personajes saca el fondo blanco solo en la zona clara que toca el
+borde (lo blanco de adentro del dibujo queda), y deja el brillo de alrededor
+semitransparente. Los PNG que ya traen transparencia se usan tal cual.
 En los personajes animados el fondo se saca cuadro por cuadro, y todos los
-cuadros se recortan igual para que el dibujo no salte. Los lugares quedan con
-su fondo (ocupan toda la pantalla).
+cuadros se recortan igual para que el dibujo no salte. Los fondos y los
+lugares quedan enteros, con su blanco (ocupan toda la pantalla).
 Los archivos *_mascara.png se saltean: son de herramientas propias de un juego.
 
 Si Gemini pintó el fondo de cuadritos (falsa transparencia), primero pasalo
@@ -38,8 +41,8 @@ ROOT = Path.cwd()
 if not (ROOT / 'pubspec.yaml').is_file():
     sys.exit('No hay pubspec.yaml acá. Correlo desde la raíz del juego.')
 JOBS = [
-    (ROOT / 'arte/objetos', ROOT / 'assets/items', 256),
-    (ROOT / 'arte/personajes', ROOT / 'assets/characters', 512),
+    (ROOT / 'arte/objetos', ROOT / 'assets/objetos', 256),
+    (ROOT / 'arte/personajes', ROOT / 'assets/personajes', 512),
 ]
 WORK_SIZE = 768  # Se procesa a este tamaño (más rápido que 2048).
 LIGHT = 70  # Hasta esta distancia al blanco, un píxel puede ser fondo.
@@ -49,7 +52,8 @@ QUALITY = '82'
 ANIM_QUALITY = 75
 ANIM_SIZE = 384  # Los animados se ven chicos: con esto alcanza y pesan menos.
 SPECK = 60  # Manchitas sueltas de menos píxeles que esto (ruido del GIF).
-PLACE_WIDTH = 1080  # Ancho de las pantallas de llegada.
+PLACE_WIDTH = 1080  # Ancho de los fondos y las pantallas de llegada.
+BACKGROUND_QUALITY = '76'
 
 
 def remove_white(img: Image.Image) -> Image.Image:
@@ -151,6 +155,18 @@ def convert_place(src: Path, dst: Path) -> None:
     save_animation(out, [d for _, d in clips], dst)
 
 
+def convert_background(src: Path, dst: Path) -> None:
+    """Un fondo quieto: entero, sin sacarle el blanco, hasta PLACE_WIDTH."""
+    resize = []
+    if Image.open(src).width > PLACE_WIDTH:  # Achica, nunca agranda.
+        resize = ['-resize', str(PLACE_WIDTH), '0']
+    subprocess.run(
+        ['cwebp', '-quiet', '-q', BACKGROUND_QUALITY, '-m', '6', *resize,
+         str(src), '-o', str(dst)],
+        check=True,
+    )
+
+
 def convert(src: Path, dst: Path, size: int) -> None:
     convert_image(Image.open(src), dst, size)
 
@@ -201,9 +217,27 @@ def main() -> None:
             convert_animated_character(src, dst, size)
             done(dst)
 
+    backgrounds = ROOT / 'arte/fondos'
+    if backgrounds.is_dir() and only:  # Los fondos, solo si se los nombra.
+        dst_dir = ROOT / 'assets/fondos'
+        dst_dir.mkdir(parents=True, exist_ok=True)
+        for src in sorted(backgrounds.glob('*.jp*g')) + sorted(
+                backgrounds.glob('*.png')):
+            if only and src.stem not in only:
+                continue
+            dst = dst_dir / f'{src.stem}.webp'
+            convert_background(src, dst)
+            done(dst)
+        for src in sorted(backgrounds.glob('*.gif')):
+            if only and src.stem not in only:
+                continue
+            dst = dst_dir / f'{src.stem}.webp'
+            convert_place(src, dst)
+            done(dst)
+
     places = ROOT / 'arte/lugares'
     if places.is_dir():
-        dst_dir = ROOT / 'assets/places'
+        dst_dir = ROOT / 'assets/lugares'
         dst_dir.mkdir(parents=True, exist_ok=True)
         for src in sorted(places.glob('*.gif')):
             if only and src.stem not in only:
