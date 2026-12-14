@@ -16,6 +16,7 @@ Acá vive lo que es verdad en Gramonia: el mundo, los personajes, los lugares, M
 | `universo/lineas-temporales.md` | Qué pasa en cada juego y en qué línea temporal. |
 | `universo/glosario.md` | Palabras propias de Gramonia. |
 | `universo/cuentos.md` | Los cuentos publicados: la fuente principal. |
+| `cuentos/` | El texto completo de cada cuento, en Markdown. |
 | `estilo/escritura.md` | Cómo se escriben los textos. |
 | `estilo/visual.md` | Tipografías, colores e ilustraciones. |
 | `juegos.md` | Los juegos y qué aportó cada uno. |
