@@ -159,6 +159,8 @@ class CreditsScreen extends StatelessWidget {
                       ),
                     TextButton(
                       style: TextButton.styleFrom(
+                        // Sin fondo, aunque el tema del juego les ponga uno.
+                        backgroundColor: Colors.transparent,
                         foregroundColor: Colors.white70,
                         textStyle: text.bodySmall,
                         visualDensity: VisualDensity.compact,
