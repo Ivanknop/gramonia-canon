@@ -8,11 +8,13 @@ Paquete Dart con lo que comparten todos los juegos de Gramonia. Vive en el canon
 | --- | --- |
 | `Clock`, `SystemClock`, `dateKey` | La hora sale de un reloj que se cambia en los tests. Los días, como texto `aaaa-mm-dd`, en hora local. |
 | `Genero`, `segunGenero`, `conGenero`, `conNombre`, `paraQuienJuega`, `maxNombre`, `limpiarNombre` | Textos con el nombre de quien juega y las tres variantes de género (`{chico\|chica\|neutro}`). `Genero` se guarda en la partida: sus valores no cambian. |
-| `gameTheme`, `titleFont`, `textFont`, `OutlinedText`, `registerFontLicenses` | El tema de Gramonia (Luckiest Guy y Nunito) y los títulos con contorno. |
+| `gameTheme`, `titleFont`, `textFont`, `OutlinedText`, `registerFontLicenses` | El tema de Gramonia (Luckiest Guy y Nunito) y los títulos con contorno. `registerFontLicenses` recibe solo las tipografías que usa el juego. |
 | `CreditsScreen` y sus textos (`creditosHistoria`, `creditosBlog`…) | La pantalla de créditos, igual en todos los juegos (skill `gramonia-creditos`). |
 | `testPartidasGuardadas` (en `package:gramonia_core/testing.dart`) | Los tests de las partidas de cada versión (`test/fixtures/partidas/vN.json`). Solo para `test/`. |
 
 Música, diálogos (`Linea`, `DialogueView`) y widgets (`Panel`, `GameImage`…) siguen en gramonia-steps. Llegan al paquete cuando el segundo juego los pida.
+
+Sin dependencias externas (solo Flutter y `material_ui`): la función que abre el link de los créditos (`openLink`) la pone cada juego, con `url_launcher` o con un canal nativo propio.
 
 ## Cómo se suma a un juego
 

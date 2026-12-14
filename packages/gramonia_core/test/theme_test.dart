@@ -76,4 +76,25 @@ void main() {
     expect(names, containsAll(['Nunito', 'Luckiest Guy']));
     expect(pedidos, containsAll([nunito, luckiest]));
   });
+
+  testWidgets('un juego puede registrar solo las tipografías que usa', (
+    tester,
+  ) async {
+    const luckiest = 'solo/LuckiestGuy/LICENSE.txt';
+    final pedidos = <String>[];
+    tester.binding.defaultBinaryMessenger.setMockMessageHandler(
+      'flutter/assets',
+      (message) async {
+        final key = utf8.decode(message!.buffer.asUint8List());
+        pedidos.add(key);
+        return ByteData.sublistView(utf8.encode('Licencia de $key'));
+      },
+    );
+    registerFontLicenses(luckiestGuyLicense: luckiest);
+    await tester.runAsync(() async {
+      await for (final _ in LicenseRegistry.licenses) {}
+    });
+    expect(pedidos, contains(luckiest));
+    expect(pedidos.where((p) => p.startsWith('solo/')), [luckiest]);
+  });
 }

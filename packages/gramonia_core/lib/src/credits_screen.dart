@@ -1,14 +1,12 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import 'textos_creditos.dart';
 import 'theme.dart';
 
-/// Abre un link afuera de la app (en el navegador).
+/// Abre un link afuera de la app (en el navegador). La pone cada juego (por
+/// ejemplo con url_launcher o con un canal nativo propio): así el paquete no
+/// suma dependencias a los juegos.
 typedef LinkOpener = Future<bool> Function(Uri link);
-
-Future<bool> _openInBrowser(Uri link) =>
-    launchUrl(link, mode: LaunchMode.externalApplication);
 
 /// Créditos, iguales en todos los juegos (skill gramonia-creditos): el
 /// juego, los autores y el link a los cuentos, en una sola pantalla.
@@ -20,7 +18,8 @@ class CreditsScreen extends StatelessWidget {
     required this.background,
     this.logo,
     this.coautores,
-    this.openLink = _openInBrowser,
+    this.extras = const [],
+    required this.openLink,
   });
 
   /// El nombre del juego (arriba y en la pantalla de licencias).
@@ -39,7 +38,11 @@ class CreditsScreen extends StatelessWidget {
   /// los hay (por ejemplo `Lucía Girotti` en Gramonia Focus).
   final String? coautores;
 
-  /// Para los tests: en vez de abrir el navegador.
+  /// Líneas propias del juego, en chiquito, debajo de lo de la IA (por
+  /// ejemplo, la atribución de un ícono). Solo las que Iván decidió.
+  final List<String> extras;
+
+  /// Abre el link a los cuentos en el navegador.
   final LinkOpener openLink;
 
   /// Abre los créditos encima de la pantalla actual. [onOpen] y [onClose]
@@ -51,6 +54,8 @@ class CreditsScreen extends StatelessWidget {
     required String background,
     Widget? logo,
     String? coautores,
+    List<String> extras = const [],
+    required LinkOpener openLink,
     VoidCallback? onOpen,
     VoidCallback? onClose,
   }) {
@@ -64,6 +69,8 @@ class CreditsScreen extends StatelessWidget {
               background: background,
               logo: logo,
               coautores: coautores,
+              extras: extras,
+              openLink: openLink,
             ),
           ),
         )
@@ -144,8 +151,16 @@ class CreditsScreen extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: text.bodySmall?.copyWith(color: Colors.white70),
                     ),
+                    for (final extra in extras)
+                      Text(
+                        extra,
+                        textAlign: TextAlign.center,
+                        style: text.bodySmall?.copyWith(color: Colors.white70),
+                      ),
                     TextButton(
                       style: TextButton.styleFrom(
+                        // Sin fondo, aunque el tema del juego les ponga uno.
+                        backgroundColor: Colors.transparent,
                         foregroundColor: Colors.white70,
                         textStyle: text.bodySmall,
                         visualDensity: VisualDensity.compact,

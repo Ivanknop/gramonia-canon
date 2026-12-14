@@ -2,6 +2,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:gramonia_core/gramonia_core.dart';
 import 'package:material_ui/material_ui.dart';
 
+/// En los tests no hay navegador.
+Future<bool> _sinNavegador(Uri link) async => true;
+
 void main() {
   Widget app(Widget home) => MaterialApp(theme: gameTheme(), home: home);
 
@@ -63,6 +66,7 @@ void main() {
           version: '0.1.0',
           background: 'assets/no_esta.webp',
           coautores: 'Lucía Girotti',
+          openLink: _sinNavegador,
         ),
       ),
     );
@@ -77,11 +81,37 @@ void main() {
           version: '0.1.0',
           background: 'assets/no_esta.webp',
           logo: Text('LOGO'),
+          openLink: _sinNavegador,
         ),
       ),
     );
     expect(find.text('LOGO'), findsOneWidget);
     expect(find.text('Juego de prueba'), findsNothing);
+  });
+
+  testWidgets('las líneas propias del juego, en chiquito y en una sola '
+      'pantalla', (tester) async {
+    const extras = ['Ícono de la manito: Magnific', 'Código: con Claude'];
+    await tester.pumpWidget(
+      app(
+        const CreditsScreen(
+          gameName: 'Juego de prueba',
+          version: '0.1.0',
+          background: 'assets/no_esta.webp',
+          extras: extras,
+          openLink: _sinNavegador,
+        ),
+      ),
+    );
+    final screen = tester.view.physicalSize / tester.view.devicePixelRatio;
+    for (final extra in extras) {
+      expect(find.text(extra), findsOneWidget, reason: extra);
+      expect(
+        tester.getRect(find.text(extra)).bottom,
+        lessThanOrEqualTo(screen.height),
+        reason: extra,
+      );
+    }
   });
 
   testWidgets('show: avisa al abrir y al cerrar (para la música)', (
@@ -97,6 +127,7 @@ void main() {
               gameName: 'Juego de prueba',
               version: '0.1.0',
               background: 'assets/no_esta.webp',
+              openLink: _sinNavegador,
               onOpen: () => eventos.add('abrir'),
               onClose: () => eventos.add('cerrar'),
             ),
