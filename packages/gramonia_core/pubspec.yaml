@@ -10,7 +10,6 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.1.0
-  url_launcher: ^6.3.3
   # Solo para lib/testing.dart (la app no lo importa).
   flutter_test:
     sdk: flutter

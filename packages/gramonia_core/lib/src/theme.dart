@@ -10,18 +10,20 @@ const textFont = 'Nunito';
 
 /// Suma las licencias de las tipografías a la pantalla de licencias
 /// (Créditos → Ver las licencias). Las rutas son los assets del juego,
-/// por ejemplo `canon/assets/fuentes/Nunito/OFL.txt`.
-void registerFontLicenses({
-  required String nunitoLicense,
-  required String luckiestGuyLicense,
-}) {
+/// por ejemplo `canon/assets/fuentes/Nunito/OFL.txt`. Cada juego pasa las de
+/// las tipografías que usa.
+void registerFontLicenses({String? nunitoLicense, String? luckiestGuyLicense}) {
   LicenseRegistry.addLicense(() async* {
-    yield LicenseEntryWithLineBreaks([
-      'Nunito',
-    ], await rootBundle.loadString(nunitoLicense));
-    yield LicenseEntryWithLineBreaks([
-      'Luckiest Guy',
-    ], await rootBundle.loadString(luckiestGuyLicense));
+    if (nunitoLicense != null) {
+      yield LicenseEntryWithLineBreaks([
+        'Nunito',
+      ], await rootBundle.loadString(nunitoLicense));
+    }
+    if (luckiestGuyLicense != null) {
+      yield LicenseEntryWithLineBreaks([
+        'Luckiest Guy',
+      ], await rootBundle.loadString(luckiestGuyLicense));
+    }
   });
 }
 

@@ -5,6 +5,7 @@
 - **Luckiest Guy**: títulos, logo, nombres de lugares, "Continuará...". Licencia Apache 2.0. Tiene un solo peso: no usar negrita.
 - **Nunito** (400, 700, 800, itálica): textos, diálogos, botones y números. Licencia SIL OFL 1.1.
 - Las licencias van en la pantalla de Créditos → Licencias.
+- **Colores de Gramonia** tiene estética propia (decidido por Iván, 2026-12-13): botones lila redondos con letra Roboto y títulos con degradado lila, sin Nunito ni `gameTheme`. Usa Luckiest Guy para títulos y los créditos comunes.
 
 ## Colores
 
